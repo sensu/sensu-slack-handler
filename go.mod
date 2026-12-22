@@ -1,6 +1,6 @@
 module github.com/sensu/sensu-slack-handler
 
-go 1.25
+go 1.27.5
 
 require (
 	github.com/sensu-community/sensu-plugin-sdk v0.12.0
